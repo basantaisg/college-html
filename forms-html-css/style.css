@@ -135,3 +135,60 @@ input[type="submit"] {
 input[type="submit"]:hover {
     background-color: #115e59;
 }
+
+input[type="range"] {
+    width: 100%;
+    -webkit-appearance: none;
+    appearance: none;
+    background: transparent;
+}
+
+input[type="range"]::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    height: 18px;
+    width: 18px;
+    border-radius: 50%;
+    background: #0d9488;
+    cursor: pointer;
+    margin-top: -7px;
+}
+
+input[type="range"]::-webkit-slider-runnable-track {
+    height: 4px;
+    cursor: pointer;
+    background: #e2e8f0;
+    border-radius: 3px;
+}
+
+input[type="range"]::-moz-range-thumb {
+    height: 18px;
+    width: 18px;
+    border-radius: 50%;
+    background: #0d9488;
+    cursor: pointer;
+}
+
+input[type="range"]::-moz-range-track {
+    height: 4px;
+    cursor: pointer;
+    background: #e2e8f0;
+    border-radius: 3px;
+}
+
+output {
+    font-weight: 600;
+    margin-top: 6px;
+    color: #334155;
+}
+
+label {
+    font-weight: 600;
+    font-size: 14px;
+    margin-top: 6px;
+    color: #334155;
+}
+
+label.inline-label {
+    font-weight: 400;
+}

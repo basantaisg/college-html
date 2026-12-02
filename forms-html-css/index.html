@@ -62,12 +62,29 @@
 
                 <br><br>
 
+                <input type="range" name="age" id="age-slider" min="14" max="100" value="40">
+                <output id="age-slider-out">40</output>
+
+                <br><br>
+
+
                 <input type="submit" value="Register">
+
             </div>
         </form>
     </div>
 
     <script>
+
+        let ageSlider = document.getElementById("age-slider");
+        let ageSliderOut = document.getElementById("age-slider-out");
+
+        ageSlider.addEventListener("input", () => {
+            ageSliderOut.textContent = ageSlider.value;
+        })
+
+
+
         window.alert("Welcome to the Registration form.");
 
         function onRegister() {
