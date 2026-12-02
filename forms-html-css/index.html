@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register Form</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+    <h3>Welcome to the Registration form.</h3>
+
+    <div class="container">
+
+
+
+        <form action="" method="post" onsubmit=onRegister()>
+            <div class="form-group">
+                <label for="firstname">First Name</label>
+                <input type="text" id="firstname" name="firstname" placeholder="Enter your first name">
+
+                <br> <br>
+
+                <label for="secondname">Second Name</label>
+                <input type="text" name="secondname" id="secondname" placeholder="Enter your second name">
+
+                <br> <br>
+
+                <label for="email">Email</label>
+                <input type="email" name="email" id="email" placeholder="Enter your Email">
+
+                <br><br>
+
+                <label for="password">Password</label>
+                <input type="password" name="password" id="password" placeholder="Enter your Password">
+
+                <br><br>
+
+                <select name="countrycode" id="cc">
+                    <option value="default" selected>Select Code</option>
+                    <option value="+91">India</option>
+                    <option value="+1">USA</option>
+                    <option value="+44">UK</option>
+                    <option value="+977">Nepal</option>
+                    <option value="+92">Pakistan</option>
+                </select>
+
+                <label for="number">Number</label>
+                <input type="number" name="number" id="number" placeholder="Enter your Number" maxlength="10">
+
+                <br> <br>
+
+                <input type="radio" name="gender" id="male"> Male
+                <input type="radio" name="gender" id="female"> Female
+                <input type="radio" name="gender" id="other"> Other
+
+                <br> <br>
+
+                <label for="subject">Subject: </label>
+
+                <br>
+
+                <input type="checkbox" name="subject" id="subject" value="math"> Math
+                <br>
+                <input type="checkbox" name="subject" id="subject" value="english"> English
+                <br>
+                <input type="checkbox" name="subject" id="subject" value="computer"> Computer
+
+                <br><br>
+
+                <textarea name="description" id="description" placeholder="Enter your description..."></textarea>
+
+                <input type="submit" value="Register">
+
+
+
+            </div>
+
+        </form>
+
+    </div>
+
+    <script>
+        window.alert("Welcome to the Registration form.");
+
+        function onRegister() {
+            alert("You have been registered successfully.");
+        }
+    </script>
+
+</body>
+
+</html>

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Facebook login-register</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h3 class="heading">Welcome To Facebook.</h3>
+        <p class="para">Connect with friends and the world around you on Facebook.</p>
+
+        <form action="" class="form">
+            <div class="form-g">
+                <input type="text" name="fullname" id="Fname" placeholder="Enter Full Name" required=false>
+                <br> <br>
+                <input type="email" name="email" id="email" placeholder="Enter your Email" required>
+                <br><br>
+                <input type="password" name="pass" id="pass" placeholder="Enter Strong Password!" minlength="6"
+                    maxlength="16" required>
+            </div>
+
+            <br>
+
+            <span class="form-btn">
+                <button class="btn" type="submit" onclick=onSubmit()>Submit</button>
+                <button type="reset">Reset</button>
+            </span>
+        </form>
+
+    </div>
+
+    <script>
+        let name = document.getElementById("Fname").value;
+        let email = document.getElementById("email").value;
+        let pass = document.getElementById("pass").value;
+
+
+
+
+
+        function onSubmit() {
+            alert("Signed up Successful.");
+            console.log(name, email, pass);
+        }
+
+
+
+
+
+    </script>
+</body>
+
+</html>
