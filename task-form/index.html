@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Task Form</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+    <div class="container">
+        <div class="heading">
+            <div class="title-row">
+                <img src="./icons/graduation-hat.png" alt="graduation-hat" class="graduation-img">
+                <h1>Student Task Form</h1>
+            </div>
+            <p class="subtitle">HTML Forms Practice &mdash; Day 4 &amp; Day 5</p>
+        </div>
+
+        <form id="taskForm">
+            <fieldset class="form-box">
+                <legend class="box-title">
+                    <img src="./icons/google-docs.png" alt="docs icon" class="docs-img">
+                    <span>Basic Inputs</span>
+                </legend>
+
+                <div class="row">
+                    <label for="fullname">
+                        <span class="icon">&#128100;</span> Full Name <span class="star">*</span>
+                    </label>
+                    <div class="input-col">
+                        <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" required>
+                        <p class="hint">&#9432; Required.</p>
+                    </div>
+                </div>
+
+                <div class="row">
+                    <label for="password">
+                        <span class="icon">&#128274;</span> Password <span class="star">*</span>
+                    </label>
+                    <div class="input-col">
+                        <div class="password-box">
+                            <input type="password" id="password" name="password" placeholder="Enter a secure password"
+                                minlength="6" required>
+                            <button type="button" id="togglePass" class="toggle-btn"
+                                title="Show or hide password">&#128065;</button>
+                        </div>
+                        <p class="hint">&#9432; Required. Use at least 6 characters.</p>
+                    </div>
+                </div>
+
+                <div class="row">
+                    <label for="email">
+                        <span class="icon">&#9993;</span> Email Address <span class="star">*</span>
+                    </label>
+                    <div class="input-col">
+                        <input type="email" id="email" name="email" placeholder="example@email.com" required>
+                        <p class="hint valid-hint" id="emailHint">&#10003; Enter a valid email address (e.g.,
+                            example@email.com).</p>
+                    </div>
+                </div>
+
+                <div class="row">
+                    <label for="age">
+                        <span class="icon">#</span> Age
+                    </label>
+                    <div class="input-col">
+                        <input type="number" id="age" name="age" placeholder="Enter your age" min="1" max="120">
+                        <p class="hint">&#9432; Enter a number (e.g., 15, 20, 30).</p>
+                    </div>
+                </div>
+
+                <div class="row">
+                    <label for="phone">
+                        <span class="icon">&#128222;</span> Phone Number
+                    </label>
+                    <div class="input-col">
+                        <input type="tel" id="phone" name="phone" placeholder="+977 98XXXXXXXX">
+                        <p class="hint">&#9432; Enter a valid phone number (e.g., +977 98XXXXXXXX).</p>
+                    </div>
+                </div>
+
+                <div class="row">
+                    <label for="portfolio">
+                        <span class="icon">&#128279;</span> Portfolio URL
+                    </label>
+                    <div class="input-col">
+                        <input type="url" id="portfolio" name="portfolio" placeholder="https://basantaparajuli.com">
+                        <p class="hint valid-hint" id="urlHint">&#10003; URL must start with https:// (e.g.,
+                            https://basantaparajuli.com).</p>
+                    </div>
+                </div>
+            </fieldset>
+        </form>
+    </div>
+
+    <script src="./script.js"></script>
+</body>
+
+</html>
