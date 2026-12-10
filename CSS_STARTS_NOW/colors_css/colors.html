@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>COLORS in CSS</title>
+    <link rel="stylesheet" href="./colors.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>Colors in Css</h1>
+        <div class="box" id="box1"></div>
+        <div class="box" id="box2"></div>
+        <div class="box" id="box3"></div>
+        <div class="box" id="box4"></div>
+
+        <div class="dynamic-change">
+            <input type="color" id="colorPicker">
+            <label for="colorPicker">Change Colors</label>
+            <button onclick="" id="colorChangerButton">Change Color</button>
+        </div>
+    </div>
+
+
+    <script>
+        let colorChangerButton = document.getElementById("colorChangerButton");
+        let colorPicker = document.getElementById("colorPicker");
+        let box = document.getElementById("box1");
+
+        colorChangerButton.addEventListener("click", () => {
+            box.style.backgroundColor = colorPicker.value;
+            console.log(colorPicker.value)
+
+        })
+    </script>
+</body>
+
+</html>
